@@ -23,7 +23,7 @@ Install lines pin the release payload commit. It holds every file the plugin loa
 Hermes Agent:
 
 ```bash
-hermes plugins install KellerAI/script-to-short-video --ref <release-sha> --no-enable
+hermes plugins install KellerAI/script-to-short-video --ref d771bfac548228cb18682965166e0223ea549cd7 --no-enable
 hermes plugins enable script-to-short-video
 ```
 
@@ -32,7 +32,7 @@ Portable packages stay disabled until you enable them, and enabling takes effect
 OpenAI Codex:
 
 ```bash
-codex plugin marketplace add KellerAI/script-to-short-video --ref <release-sha>
+codex plugin marketplace add KellerAI/script-to-short-video --ref d771bfac548228cb18682965166e0223ea549cd7
 codex plugin add script-to-short-video@kellerai-script-to-short-video
 ```
 
