@@ -1,0 +1,20 @@
+{
+  "name": "kellerai-script-to-short-video",
+  "interface": {
+    "displayName": "KellerAI: Script to Short Video"
+  },
+  "plugins": [
+    {
+      "name": "script-to-short-video",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
