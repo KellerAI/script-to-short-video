@@ -18,6 +18,8 @@ Turns a script or idea into a 30-second 9:16 video short with voiceover and burn
 
 ## Install
 
+Install lines pin the release payload commit. It holds every file the plugin loads; the `v0.1.0` tag adds only this pin to the README and the changelog.
+
 Hermes Agent:
 
 ```bash
@@ -25,9 +27,18 @@ hermes plugins install KellerAI/script-to-short-video --ref <release-sha> --no-e
 hermes plugins enable script-to-short-video
 ```
 
-Portable packages stay disabled until you enable them. Once enabled, the skills appear as `script-to-short-video:get-started` and `script-to-short-video:make-short`.
+Portable packages stay disabled until you enable them, and enabling takes effect on your next session. Hermes namespaces portable skills by plugin. On Hermes 0.22 they load as `agent-plugin-script-to-short-video-a218e6b0:get-started`, `agent-plugin-script-to-short-video-a218e6b0:make-short`.
 
-OpenAI Codex or the ChatGPT desktop app: this repository ships a marketplace file at `.agents/plugins/marketplace.json`. Add the repository as a plugin marketplace and install `script-to-short-video`.
+OpenAI Codex:
+
+```bash
+codex plugin marketplace add KellerAI/script-to-short-video --ref <release-sha>
+codex plugin add script-to-short-video@kellerai-script-to-short-video
+```
+
+`codex plugin add` enables the plugin when it installs it. `codex plugin remove script-to-short-video@kellerai-script-to-short-video` uninstalls it and keeps the marketplace. Skills load in Codex as `script-to-short-video:get-started`, `script-to-short-video:make-short`. The ChatGPT desktop app reads the same `.agents/plugins/marketplace.json` format according to OpenAI's plugin documentation; it has not been tested separately here.
+
+Tested on 2026-11-26 with Hermes Agent 0.22.0 and Codex 0.166.0: pinned install, `hermes plugins validate` and `doctor`, and the Codex marketplace listing. Skill loading and enable/disable were verified on the sibling plugin `weekly-bot-upgrade-reviewer`, which has the same package layout; they were not repeated here.
 
 ## Skills
 
