@@ -76,6 +76,15 @@ Check the ElevenLabs MCP server's own README for current setup; this repository 
 - Model calls are your host's own; the plugin adds none.
 - Skills only: no tools, hooks, MCP servers, scripts, compiled binaries, stored credentials or telemetry.
 
+## Privacy, Support, and Claude Directory
+
+In compliance with Section 1.E of the Anthropic Software Directory Policy, this skills-only plugin runs locally inside your assistant, makes zero network calls to KellerAI servers, and collects zero conversation or prompt data.
+
+Your assistant handles model calls. If you approve voice generation, your assistant sends the script to ElevenLabs through your own account.
+
+- [Support](https://kellerai.io/contact)
+- [Privacy Policy](https://kellerai.io/privacy)
+
 ## Honest limits
 
 - Rendering needs video tools on your computer and takes time and disk space.
