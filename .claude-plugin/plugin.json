@@ -1,0 +1,20 @@
+{
+  "name": "script-to-short-video",
+  "version": "0.1.0",
+  "description": "Turn a source article or script into a structured short-form video render plan with beat timing and quality gates.",
+  "author": {
+    "name": "Keller AI, Inc."
+  },
+  "homepage": "https://github.com/KellerAI/script-to-short-video",
+  "repository": "https://github.com/KellerAI/script-to-short-video",
+  "privacyPolicyUrl": "https://kellerai.io/privacy",
+  "supportUrl": "https://kellerai.io/contact",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "shorts",
+    "script",
+    "content",
+    "skills"
+  ]
+}
